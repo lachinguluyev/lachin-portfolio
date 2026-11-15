@@ -2,8 +2,8 @@
 """
 Favicon set, built from the real brand logo.
 
-The "LA" glyphs are cut straight out of assets/brand/logo-black.png (the
-LACHIN ARCHITECTS mark) so the icon uses the brand typeface, not a lookalike.
+The "LA" glyphs are cut straight out of assets/brand/LACHIN NEW copy.png (the
+LACHIN wordmark) so the icon uses the brand typeface, not a lookalike.
 A full wordmark is unreadable at 16px, which is the size Google and the browser
 tab actually show — hence the monogram.
 
@@ -16,11 +16,13 @@ from PIL import Image
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 
-SRC = os.path.join("assets", "brand", "logo-black.png")
+SRC = os.path.join("assets", "brand", "LACHIN NEW copy.png")   # dark LACHIN wordmark on white
 
 # ── isolate the LACHIN wordmark and cut out the L and A ────────
-im = Image.open(SRC).convert("L")
-mask = np.array(im) > 140
+_src = Image.open(SRC).convert("RGBA")
+_bg = Image.new("RGBA", _src.size, (255, 255, 255, 255))
+im = Image.alpha_composite(_bg, _src).convert("L")   # flatten transparency onto white
+mask = np.array(im) < 140            # dark glyphs on a light background
 
 bands, start = [], None
 for y in range(mask.shape[0]):
