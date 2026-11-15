@@ -19,10 +19,11 @@ const projects = [
     },
     title: 'Philadelphia',
     cover: 'assets/images/Philadelphia/philadelfia-3.jpg',
-    hero:  'assets/images/Philadelphia/philadelfia-3.jpg',
+    hero:  'assets/images/Philadelphia/philadelfia.jpg',
     images: [
       'assets/images/Philadelphia/philadelfia.jpg',
       'assets/images/Philadelphia/philadelfia-2.jpg',
+      'assets/images/Philadelphia/philadelfia-3.jpg',
     ],
     category: 'interactive',
     meta: [
