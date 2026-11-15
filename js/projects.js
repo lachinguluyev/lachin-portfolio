@@ -1,5 +1,37 @@
 const projects = [
   {
+    id: 'philadelphia',
+    i18n: {
+      de: {
+        description: "Ich habe das Projekt von Anfang bis Ende in der Unreal Engine entwickelt, die architektonische Umgebung aufgebaut und verfeinert und die Visuals anschließend mit Nano Banana Pro veredelt, um einen höheren Grad an Fotorealismus zu erreichen.\n\nDie finalen Bilder sind außerdem in die In-Engine-Galerie integriert und stehen dem Vertriebsteam direkt für Präsentationen und Marketing zur Verfügung.\n\nTools & Workflow:\nUnreal Engine | Nano Banana Pro\n\nEchtzeit-Visualisierung und KI-Technologie verbinden, um Architekturpräsentationen in wirkungsvolle Vertriebswerkzeuge zu verwandeln.",
+        meta: [
+          { label: "Unreal-Engine-Entwicklung & Visualisierung", value: "Lachin Guluyev ( LACHIN ARCHITECTS )" },
+          { label: "Software", value: "Unreal Engine • Nano Banana Pro" },
+        ],
+      },
+      az: {
+        description: "Layihəni əvvəldən sona qədər Unreal Engine-də hazırladım, memarlıq mühitini yaradıb təkmilləşdirdim, sonra vizualları daha yüksək fotorealizm üçün Nano Banana Pro ilə gücləndirdim.\n\nYekun görüntülər həmçinin oyun mühərrikinin içindəki Qalereyaya inteqrasiya olunub və satış komandasına təqdimat və marketinq üçün birbaşa əlçatandır.\n\nAlətlər və iş axını:\nUnreal Engine | Nano Banana Pro\n\nReal-time vizuallaşdırma ilə süni intellekt texnologiyasını birləşdirərək memarlıq təqdimatlarını güclü satış alətlərinə çevirmək.",
+        meta: [
+          { label: "Unreal Engine İnkişafı və Vizuallaşdırma", value: "Lachin Guluyev ( LACHIN ARCHITECTS )" },
+          { label: "Proqramlar", value: "Unreal Engine • Nano Banana Pro" },
+        ],
+      },
+    },
+    title: 'Philadelphia',
+    cover: 'assets/images/Philadelphia/philadelfia-3.jpg',
+    hero:  'assets/images/Philadelphia/philadelfia-3.jpg',
+    images: [
+      'assets/images/Philadelphia/philadelfia.jpg',
+      'assets/images/Philadelphia/philadelfia-2.jpg',
+    ],
+    category: 'interactive',
+    meta: [
+      { label: 'Unreal Engine Development & Visualization', value: 'Lachin Guluyev ( LACHIN ARCHITECTS )' },
+      { label: 'Software',                                  value: 'Unreal Engine • Nano Banana Pro' },
+    ],
+    description: 'Developing the project from start to finish in Unreal Engine, creating and refining the architectural environment, then enhancing the visuals with Nano Banana Pro to achieve a higher level of photorealism.\n\nThe final images are also integrated into the in-engine Gallery, making them directly accessible to the sales team for presentations and marketing purposes.\n\nTools & Workflow:\nUnreal Engine | Nano Banana Pro\n\nCombining real-time visualization and AI technology to transform architectural presentations into powerful sales tools.',
+  },
+  {
     id: 'sea-breeze-hotel',
     i18n: {
       de: {
