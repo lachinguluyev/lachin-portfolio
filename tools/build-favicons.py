@@ -97,7 +97,7 @@ print("favicons written: ico, 32, 48, 96, 144, 192, 512, apple-touch-icon")
 
 manifest = {
     "name": "Lachin Guluyev",
-    "short_name": "LACHIN",
+    "short_name": "LACHIN GULUYEV",
     "icons": [
         {"src": "/favicon-192.png", "sizes": "192x192", "type": "image/png"},
         {"src": "/favicon-512.png", "sizes": "512x512", "type": "image/png"},
