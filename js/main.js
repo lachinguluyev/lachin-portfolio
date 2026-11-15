@@ -17,7 +17,7 @@ function buildWorks() {
 
   const visible = activeWorksFilter === 'all'
     ? projects
-    : projects.filter(p => p.category === activeWorksFilter);
+    : projects.filter(p => p.category === activeWorksFilter || (p.alsoIn || []).includes(activeWorksFilter));
 
   visible.forEach(project => {
     const a = document.createElement('a');

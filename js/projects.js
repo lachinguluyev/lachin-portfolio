@@ -25,7 +25,8 @@ const projects = [
       'assets/images/Philadelphia/philadelfia-2.jpg',
       'assets/images/Philadelphia/philadelfia-3.jpg',
     ],
-    category: 'interactive',
+    category: 'facade',
+    alsoIn: ['interactive'], /* also listed under this filter */
     meta: [
       { label: 'Unreal Engine Development & Visualization', value: 'Lachin Guluyev ( LACHIN ARCHITECTS )' },
       { label: 'Software',                                  value: 'Unreal Engine • Nano Banana Pro' },
