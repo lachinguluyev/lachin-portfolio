@@ -69,7 +69,7 @@ def make_desc(text, limit=158):
 
 # ── shared JSON-LD graph (studio + person + website) ───────────
 STUDIO_DESC = ("Architectural visualization, interior design and real-time Unreal Engine "
-               "applications by Lachin Guluyev and the LACHIN ARCHITECTS team.")
+               "applications by Lachin Guluyev.")
 
 def place(name, street, city, country, code=None):
     addr = {"@type": "PostalAddress", "streetAddress": street,
@@ -81,8 +81,7 @@ def place(name, street, city, country, code=None):
 STUDIO_LD = {
     "@type": "ProfessionalService",
     "@id": SITE + "/#studio",
-    "name": "LACHIN ARCHITECTS",
-    "alternateName": "Lachin Guluyev",
+    "name": "Lachin Guluyev",
     "url": SITE + "/",
     "image": SITE + "/assets/og/default.jpg",
     "logo": SITE + "/favicon-512.png",
@@ -128,7 +127,7 @@ WEBSITE_LD = {
     "@type": "WebSite",
     "@id": SITE + "/#website",
     "url": SITE + "/",
-    "name": "Lachin Guluyev — LACHIN ARCHITECTS",
+    "name": "Lachin Guluyev",
     "publisher": {"@id": SITE + "/#studio"},
     "inLanguage": ["en", "de", "az"],
 }
@@ -153,7 +152,7 @@ def head_block(title, desc, canonical, og_image, og_alt, og_type="website",
     b.append('  <meta name="theme-color" content="#0c0c0c" />')
     b.append("")
     b.append('  <meta property="og:type" content="%s" />' % og_type)
-    b.append('  <meta property="og:site_name" content="Lachin Guluyev — LACHIN ARCHITECTS" />')
+    b.append('  <meta property="og:site_name" content="Lachin Guluyev" />')
     b.append('  <meta property="og:title" content="%s" />' % esc(title))
     b.append('  <meta property="og:description" content="%s" />' % esc(desc))
     b.append('  <meta property="og:url" content="%s" />' % canonical)
@@ -195,7 +194,7 @@ DEFAULT_OG_ALT = "Interior visualization by Lachin Guluyev — White City Apartm
 PAGES = {
 "index.html": dict(
     title="Lachin Guluyev — Architectural Visualization & Interior Design | Baku",
-    desc="Photorealistic architectural visualization, interior design and real-time Unreal Engine experiences by Lachin Guluyev — LACHIN ARCHITECTS, Baku.",
+    desc="Photorealistic architectural visualization, interior design and real-time Unreal Engine experiences by Lachin Guluyev, Baku.",
     canonical=SITE + "/",
     graph=[STUDIO_LD, PERSON_LD, WEBSITE_LD]),
 

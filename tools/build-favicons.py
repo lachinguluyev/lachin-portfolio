@@ -94,7 +94,7 @@ MASTER.resize((64, 64), Image.LANCZOS).save(
 print("favicons written: ico, 32, 48, 96, 144, 192, 512, apple-touch-icon")
 
 manifest = {
-    "name": "Lachin Guluyev — LACHIN ARCHITECTS",
+    "name": "Lachin Guluyev",
     "short_name": "LACHIN",
     "icons": [
         {"src": "/favicon-192.png", "sizes": "192x192", "type": "image/png"},

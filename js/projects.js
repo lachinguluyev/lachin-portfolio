@@ -5,14 +5,14 @@ const projects = [
       de: {
         description: "Ich habe das Projekt von Anfang bis Ende in der Unreal Engine entwickelt, die architektonische Umgebung aufgebaut und verfeinert und die Visuals anschließend mit Nano Banana Pro veredelt, um einen höheren Grad an Fotorealismus zu erreichen.\n\nDie finalen Bilder sind außerdem in die In-Engine-Galerie integriert und stehen dem Vertriebsteam direkt für Präsentationen und Marketing zur Verfügung.\n\nTools & Workflow:\nUnreal Engine | Nano Banana Pro\n\nEchtzeit-Visualisierung und KI-Technologie verbinden, um Architekturpräsentationen in wirkungsvolle Vertriebswerkzeuge zu verwandeln.",
         meta: [
-          { label: "Unreal-Engine-Entwicklung & Visualisierung", value: "Lachin Guluyev ( LACHIN ARCHITECTS )" },
+          { label: "Unreal-Engine-Entwicklung & Visualisierung", value: "Lachin Guluyev" },
           { label: "Software", value: "Unreal Engine • Nano Banana Pro" },
         ],
       },
       az: {
         description: "Layihəni əvvəldən sona qədər Unreal Engine-də hazırladım, memarlıq mühitini yaradıb təkmilləşdirdim, sonra vizualları daha yüksək fotorealizm üçün Nano Banana Pro ilə gücləndirdim.\n\nYekun görüntülər həmçinin oyun mühərrikinin içindəki Qalereyaya inteqrasiya olunub və satış komandasına təqdimat və marketinq üçün birbaşa əlçatandır.\n\nAlətlər və iş axını:\nUnreal Engine | Nano Banana Pro\n\nReal-time vizuallaşdırma ilə süni intellekt texnologiyasını birləşdirərək memarlıq təqdimatlarını güclü satış alətlərinə çevirmək.",
         meta: [
-          { label: "Unreal Engine İnkişafı və Vizuallaşdırma", value: "Lachin Guluyev ( LACHIN ARCHITECTS )" },
+          { label: "Unreal Engine İnkişafı və Vizuallaşdırma", value: "Lachin Guluyev" },
           { label: "Proqramlar", value: "Unreal Engine • Nano Banana Pro" },
         ],
       },
@@ -28,7 +28,7 @@ const projects = [
     category: 'facade',
     alsoIn: ['interactive'], /* also listed under this filter */
     meta: [
-      { label: 'Unreal Engine Development & Visualization', value: 'Lachin Guluyev ( LACHIN ARCHITECTS )' },
+      { label: 'Unreal Engine Development & Visualization', value: 'Lachin Guluyev' },
       { label: 'Software',                                  value: 'Unreal Engine • Nano Banana Pro' },
     ],
     description: 'Developing the project from start to finish in Unreal Engine, creating and refining the architectural environment, then enhancing the visuals with Nano Banana Pro to achieve a higher level of photorealism.\n\nThe final images are also integrated into the in-engine Gallery, making them directly accessible to the sales team for presentations and marketing purposes.\n\nTools & Workflow:\nUnreal Engine | Nano Banana Pro\n\nCombining real-time visualization and AI technology to transform architectural presentations into powerful sales tools.',
@@ -39,14 +39,14 @@ const projects = [
       de: {
         description: "Meine Rolle in diesem Projekt umfasste die 3D-Gebäudemodellierung, die Gestaltung der Umgebung und die Erstellung fotorealistischer Architektur-Renderings mit 3ds Max und Corona Renderer.\n\nDie finalen Renderings wurden anschließend mit Nano Banana Pro weiter veredelt, um einen noch höheren Realismus zu erreichen — überzeugende Visuals, zugeschnitten auf das Immobilien-Vertriebsteam.\n\nTools & Workflow:\n3ds Max | Corona Renderer | Nano Banana Pro\n\nArchitekturkonzepte in hochwertige Visualisierungen für Immobilienmarketing und -vertrieb verwandeln.",
         meta: [
-          { label: "3D-Modellierung & Visualisierung", value: "Lachin Guluyev ( LACHIN ARCHITECTS )" },
+          { label: "3D-Modellierung & Visualisierung", value: "Lachin Guluyev" },
           { label: "Software", value: "3ds Max • Corona Renderer • Nano Banana Pro" },
         ],
       },
       az: {
         description: "Bu layihədə mənim rolum 3D bina modelləşdirilməsi, ətraf mühitin yaradılması və 3ds Max ilə Corona Renderer vasitəsilə fotorealistik memarlıq renderlərinin hazırlanması idi.\n\nYekun renderlər daha yüksək realizm əldə etmək üçün Nano Banana Pro ilə əlavə təkmilləşdirildi — daşınmaz əmlak satış komandası üçün təsirli vizuallar yaradıldı.\n\nAlətlər və iş axını:\n3ds Max | Corona Renderer | Nano Banana Pro\n\nMemarlıq konseptlərini daşınmaz əmlakın marketinqi və satışı üçün yüksək keyfiyyətli vizuallara çevirmək.",
         meta: [
-          { label: "3D Modelləşdirmə və Vizuallaşdırma", value: "Lachin Guluyev ( LACHIN ARCHITECTS )" },
+          { label: "3D Modelləşdirmə və Vizuallaşdırma", value: "Lachin Guluyev" },
           { label: "Proqramlar", value: "3ds Max • Corona Renderer • Nano Banana Pro" },
         ],
       },
@@ -60,7 +60,7 @@ const projects = [
     ],
     category: 'facade',
     meta: [
-      { label: '3D Modeling & Visualization', value: 'Lachin Guluyev ( LACHIN ARCHITECTS )' },
+      { label: '3D Modeling & Visualization', value: 'Lachin Guluyev' },
       { label: 'Software',                    value: '3ds Max • Corona Renderer • Nano Banana Pro' },
     ],
     description: 'My role in this project involved 3D building modeling, environment creation, and producing photorealistic architectural renders using 3ds Max and Corona Renderer.\n\nThe final renders were further enhanced with Nano Banana Pro to achieve an even higher level of realism, creating compelling visuals tailored for the real estate sales team.\n\nTools & Workflow:\n3ds Max | Corona Renderer | Nano Banana Pro\n\nTransforming architectural concepts into high-quality visuals for real estate marketing and sales.',
@@ -71,7 +71,7 @@ const projects = [
       de: {
         description: "Design bedeutet nicht nur, wie ein Raum aussieht — sondern wie er sich anfühlt. Für dieses Interieur habe ich eine warme, ruhige und zeitlose Atmosphäre geschaffen: natürliches Holz, Stein, weiche neutrale Töne und klare architektonische Linien.\n\nDie 3D-Visualisierung wurde erstellt, um Designkonzept, Materialien, Proportionen und die gesamte Atmosphäre so realistisch wie möglich zu vermitteln. Für mich ist Architekturvisualisierung nicht einfach nur ein schönes Bild — sie übersetzt eine Idee in ein visuelles Erlebnis und hilft dem Kunden, den Raum zu verstehen, bevor er Realität wird.\n\nInnenarchitektur & 3D-Visualisierung\nKonzept • Materialien • Licht • Komposition • Visualisierung",
         meta: [
-          { label: "Innenarchitekt & 3D-Artist", value: "Lachin Guluyev ( LACHIN ARCHITECTS )" },
+          { label: "Innenarchitekt & 3D-Artist", value: "Lachin Guluyev" },
           { label: "Jahr", value: "2026" },
           { label: "Technik", value: "Vollständig CGI — keine KI" },
           { label: "Software", value: "3ds Max • Corona Renderer • Photoshop" },
@@ -86,7 +86,7 @@ const projects = [
       az: {
         description: "Dizayn yalnız məkanın necə göründüyü deyil — necə hiss olunduğudur. Bu interyerdə təbii ağac, daş, yumşaq neytral tonlar və təmiz memarlıq xətlərini birləşdirərək isti, sakit və zamansız bir atmosfer yaratmağa fokuslandım.\n\n3D vizuallaşdırma dizayn konseptini, materialları, proporsiyaları və ümumi atmosferi mümkün qədər real çatdırmaq üçün hazırlanıb. Mənim üçün memarlıq vizuallaşdırması sadəcə gözəl şəkil yaratmaq deyil — ideyanı vizual təcrübəyə çevirmək və müştəriyə məkanı reallığa çevrilməzdən əvvəl anlamağa kömək etmək yoludur.\n\nİnteryer Dizaynı və 3D Vizuallaşdırma\nKonsept • Materiallar • İşıq • Kompozisiya • Vizuallaşdırma",
         meta: [
-          { label: "İnteryer Dizayner və 3D Artist", value: "Lachin Guluyev ( LACHIN ARCHITECTS )" },
+          { label: "İnteryer Dizayner və 3D Artist", value: "Lachin Guluyev" },
           { label: "İl", value: "2026" },
           { label: "Texnika", value: "Tam CGI — süni intellekt deyil" },
           { label: "Proqramlar", value: "3ds Max • Corona Renderer • Photoshop" },
@@ -125,7 +125,7 @@ const projects = [
     ],
     category: 'interiors',
     meta: [
-      { label: 'Interior Designer & 3D Artist', value: 'Lachin Guluyev ( LACHIN ARCHITECTS )' },
+      { label: 'Interior Designer & 3D Artist', value: 'Lachin Guluyev' },
       { label: 'Year',                          value: '2026' },
       { label: 'Technique',                     value: 'Full CGI — not AI' },
       { label: 'Software',                      value: '3ds Max • Corona Renderer • Photoshop' },
@@ -212,7 +212,7 @@ const projects = [
       de: {
         description: "Ein warmer, moderner Wohnraum: natürliche Texturen, weiche neutrale Farbtöne und sorgfältig aufgebautes Licht schaffen eine ruhige und elegante Atmosphäre.",
         meta: [
-          { label: "Innenarchitekt & 3D-Artist", value: "Lachin Guluyev ( LACHIN ARCHITECTS )" },
+          { label: "Innenarchitekt & 3D-Artist", value: "Lachin Guluyev" },
           { label: "Jahr", value: "2026" },
           { label: "Status", value: "Gebaut" },
         ],
@@ -220,7 +220,7 @@ const projects = [
       az: {
         description: "İsti və müasir yaşayış məkanı — təbii teksturalar, yumşaq neytral tonlar və diqqətlə qurulmuş işıq qatları sakit və zərif bir atmosfer yaradır.",
         meta: [
-          { label: "İnteryer Dizayner və 3D Artist", value: "Lachin Guluyev ( LACHIN ARCHITECTS )" },
+          { label: "İnteryer Dizayner və 3D Artist", value: "Lachin Guluyev" },
           { label: "İl", value: "2026" },
           { label: "Status", value: "Tikilib" },
         ],
@@ -243,7 +243,7 @@ const projects = [
     ],
     category: 'interiors',
     meta: [
-      { label: 'Interior Designer & 3D Artist', value: 'Lachin Guluyev ( LACHIN ARCHITECTS )' },
+      { label: 'Interior Designer & 3D Artist', value: 'Lachin Guluyev' },
       { label: 'Year',                          value: '2026' },
       { label: 'Status',                        value: 'Built' },
     ],
@@ -551,17 +551,17 @@ const projects = [
     id: 'villa-143',
     i18n: {
       de: {
-        description: "HAUS 143 — in Baku, Aserbaidschan.\n\nRendering und Bauprozess\n\nWir erstellen nicht nur Renderings, wir setzen das Projekt auch um. Für dieses Außendesign haben wir klassische architektonische Elemente verwendet. Lachin Guluyev und das Team von LACHIN ARCHITECTS haben Entwurf und 3D-Visualisierung erstellt.\n\nSie können uns auch die Planung, Renovierung und den Bau Ihrer Villa, Wohnung oder Gewerbefläche anvertrauen.",
+        description: "HAUS 143 — in Baku, Aserbaidschan.\n\nRendering und Bauprozess\n\nWir erstellen nicht nur Renderings, wir setzen das Projekt auch um. Für dieses Außendesign haben wir klassische architektonische Elemente verwendet. Lachin Guluyev hat Entwurf und 3D-Visualisierung erstellt.\n\nSie können uns auch die Planung, Renovierung und den Bau Ihrer Villa, Wohnung oder Gewerbefläche anvertrauen.",
         meta: [
-          { label: "Design & Visualisierung", value: "Lachin Guluyev, LACHIN ARCHITECTS" },
+          { label: "Design & Visualisierung", value: "Lachin Guluyev" },
           { label: "Standort", value: "Baku, Aserbaidschan" },
           { label: "Status", value: "Gebaut" },
         ],
       },
       az: {
-        description: "HOUSE 143 — Bakı, Azərbaycan.\n\nRender və tikinti prosesi\n\nBiz yalnız render yaratmırıq, layihəni real da edirik. Bu eksteryerdə klassik memarlıq elementlərindən istifadə etdik. Dizayn və 3D vizuallaşdırma Lachin Guluyev və LACHIN ARCHITECTS komandası tərəfindən hazırlanıb.\n\nVillanızın, mənzilinizin və ya kommersiya obyektinizin dizaynını, təmirini və tikintisini də bizə etibar edə bilərsiniz.",
+        description: "HOUSE 143 — Bakı, Azərbaycan.\n\nRender və tikinti prosesi\n\nBiz yalnız render yaratmırıq, layihəni real da edirik. Bu eksteryerdə klassik memarlıq elementlərindən istifadə etdik. Dizayn və 3D vizuallaşdırma Lachin Guluyev tərəfindən hazırlanıb.\n\nVillanızın, mənzilinizin və ya kommersiya obyektinizin dizaynını, təmirini və tikintisini də bizə etibar edə bilərsiniz.",
         meta: [
-          { label: "Dizayn və Vizuallaşdırma", value: "Lachin Guluyev, LACHIN ARCHITECTS" },
+          { label: "Dizayn və Vizuallaşdırma", value: "Lachin Guluyev" },
           { label: "Yerləşmə", value: "Bakı, Azərbaycan" },
           { label: "Status", value: "Tikilib" },
         ],
@@ -579,11 +579,11 @@ const projects = [
     ],
     category: 'construction',
     meta: [
-      { label: 'Design & Visualization', value: 'Lachin Guluyev, LACHIN ARCHITECTS' },
+      { label: 'Design & Visualization', value: 'Lachin Guluyev' },
       { label: 'Location',               value: 'Baku, Azerbaijan' },
       { label: 'Status',                 value: 'Built' },
     ],
-    description: 'HOUSE 143 — in Baku, Azerbaijan.\n\nRender and Construction Process\n\nWe do not only create renders, but we also make the project real. For this exterior, we used classic architectural elements. Lachin Guluyev and the LACHIN ARCHITECTS team created the design and 3D visualization.\n\nYou can also trust us with the design, renovation, and construction of your villa, apartment, or commercial property.',
+    description: 'HOUSE 143 — in Baku, Azerbaijan.\n\nRender and Construction Process\n\nWe do not only create renders, but we also make the project real. For this exterior, we used classic architectural elements. Lachin Guluyev created the design and 3D visualization.\n\nYou can also trust us with the design, renovation, and construction of your villa, apartment, or commercial property.',
   },
   {
     id: 'sumgayit-built',
