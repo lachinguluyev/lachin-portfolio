@@ -12,7 +12,7 @@ ROOT = r"C:\Users\user\Desktop\DESIGN\CODING\PROJECT1"
 os.chdir(ROOT)
 
 SITE = "https://lachinguluyev.com"
-TODAY = "2026-10-04"
+TODAY = "2026-11-16"
 
 START = "  <!-- SEO:START -->"
 END = "  <!-- SEO:END -->"

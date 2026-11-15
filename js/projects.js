@@ -1,5 +1,37 @@
 const projects = [
   {
+    id: 'sea-breeze-hotel',
+    i18n: {
+      de: {
+        description: "Meine Rolle in diesem Projekt umfasste die 3D-Gebäudemodellierung, die Gestaltung der Umgebung und die Erstellung fotorealistischer Architektur-Renderings mit 3ds Max und Corona Renderer.\n\nDie finalen Renderings wurden anschließend mit Nano Banana Pro weiter veredelt, um einen noch höheren Realismus zu erreichen — überzeugende Visuals, zugeschnitten auf das Immobilien-Vertriebsteam.\n\nTools & Workflow:\n3ds Max | Corona Renderer | Nano Banana Pro\n\nArchitekturkonzepte in hochwertige Visualisierungen für Immobilienmarketing und -vertrieb verwandeln.",
+        meta: [
+          { label: "3D-Modellierung & Visualisierung", value: "Lachin Guluyev ( LACHIN ARCHITECTS )" },
+          { label: "Software", value: "3ds Max • Corona Renderer • Nano Banana Pro" },
+        ],
+      },
+      az: {
+        description: "Bu layihədə mənim rolum 3D bina modelləşdirilməsi, ətraf mühitin yaradılması və 3ds Max ilə Corona Renderer vasitəsilə fotorealistik memarlıq renderlərinin hazırlanması idi.\n\nYekun renderlər daha yüksək realizm əldə etmək üçün Nano Banana Pro ilə əlavə təkmilləşdirildi — daşınmaz əmlak satış komandası üçün təsirli vizuallar yaradıldı.\n\nAlətlər və iş axını:\n3ds Max | Corona Renderer | Nano Banana Pro\n\nMemarlıq konseptlərini daşınmaz əmlakın marketinqi və satışı üçün yüksək keyfiyyətli vizuallara çevirmək.",
+        meta: [
+          { label: "3D Modelləşdirmə və Vizuallaşdırma", value: "Lachin Guluyev ( LACHIN ARCHITECTS )" },
+          { label: "Proqramlar", value: "3ds Max • Corona Renderer • Nano Banana Pro" },
+        ],
+      },
+    },
+    title: 'Sea Breeze Hotel',
+    cover: 'assets/images/Sea breeze hotel/sea breeze hotel 1.jpg',
+    hero:  'assets/images/Sea breeze hotel/sea breeze hotel 1.jpg',
+    images: [
+      'assets/images/Sea breeze hotel/sea breeze hotel 2.jpg',
+      'assets/images/Sea breeze hotel/sea breeze hotel 3.jpg',
+    ],
+    category: 'facade',
+    meta: [
+      { label: '3D Modeling & Visualization', value: 'Lachin Guluyev ( LACHIN ARCHITECTS )' },
+      { label: 'Software',                    value: '3ds Max • Corona Renderer • Nano Banana Pro' },
+    ],
+    description: 'My role in this project involved 3D building modeling, environment creation, and producing photorealistic architectural renders using 3ds Max and Corona Renderer.\n\nThe final renders were further enhanced with Nano Banana Pro to achieve an even higher level of realism, creating compelling visuals tailored for the real estate sales team.\n\nTools & Workflow:\n3ds Max | Corona Renderer | Nano Banana Pro\n\nTransforming architectural concepts into high-quality visuals for real estate marketing and sales.',
+  },
+  {
     id: 'mountain-house',
     i18n: {
       de: {
