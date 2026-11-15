@@ -55,6 +55,7 @@ const projects = [
     cover: 'assets/images/Sea breeze hotel/sea breeze hotel 1.jpg',
     hero:  'assets/images/Sea breeze hotel/sea breeze hotel 1.jpg',
     images: [
+      'assets/images/Sea breeze hotel/sea breeze hotel 1.jpg',
       'assets/images/Sea breeze hotel/sea breeze hotel 2.jpg',
       'assets/images/Sea breeze hotel/sea breeze hotel 3.jpg',
     ],
