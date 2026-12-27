@@ -29,7 +29,7 @@ IMG = {
  "farnsworth-house": {"1": ("Edith Farnsworth House/CHICAGO.jpg", (0, .09, 1, 1)), "2": ("Edith Farnsworth House/CHICAGO-1.jpg", None), "3": ("Edith Farnsworth House/CHICAGO-2.jpg", None)},
  "interactive-application": {"1": ("Interactive App/Ipad-Interactive.jpg", None), "2": ("Interactive App/REALTIME3.jpg", None), "3": ("Interactive App/REALTIME1.jpg", None), "4": ("Interactive App/REALTIME2.jpg", None)},
  "santafe-2025": {"1": ("Hyundai SantaFe/SANTA-FE.jpg", None), "2": ("Hyundai SantaFe/SANTA-FE-1.jpg", None), "3": ("Hyundai SantaFe/SANTA-FE-2.jpg", None), "4": ("Hyundai SantaFe/SANTA-FE-3.jpg", None), "5": ("Hyundai SantaFe/SANTA-FE-4.jpg", None)},
- "armoni-residence": {str(k): (os.path.join(ROOT, "src", "opening", f"{v:02d}.jpg"), None) for k, v in {1: 2, 2: 7, 3: 11, 4: 5, 5: 10, 6: 3, 7: 9, 8: 12, 9: 6, 10: 16, 11: 13, 12: 14, 13: 15}.items()},   # the same originals as the opening
+ "armoni-residence": {str(k): (os.path.join(ROOT, "src", "opening", f"{v:02d}.jpg"), None) for k, v in {1: 2, 2: 7, 3: 11, 4: 5, 5: 10, 7: 9, 8: 12, 9: 6, 11: 13}.items()},   # the same originals as the opening
  "opening": {str(i): (os.path.join(ROOT, "src", "opening", f"{i:02d}.jpg"), None) for i in range(1, 17)},   # first screen of the home page
  "press": {**{k: (os.path.join(ROOT, "src", "press", f), None) for k, f in {"tv": "azad-tv.jpg", "award": "design-award.png", "renderize": "renderize.jpg", "mamba": "black-mamba.png"}.items()}},   # About: awards and media
  "studio": {"portrait": ("LACHIN GULUYEV ABOUT.JPG", None), "tour": (os.path.join(ROOT, "src", "tour-still.jpg"), (.13, 0, 1, .87))},
