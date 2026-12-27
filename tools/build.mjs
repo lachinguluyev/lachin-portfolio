@@ -127,7 +127,7 @@ const home = c => {
 <div class="stage-b"><h1 class="pairline">${nm(t(T.home.h1[0]))} <span>${t(T.home.h1[1])}</span></h1></div>
 </section>
 <section class="sel"><div class="bar"><h2>${t(T.home.sel)}</h2><a class="u" href="${href('projects')}">${t(T.home.all)}</a></div>
-<div class="mod">${pj('white-city-apartment', '1', 8)}${pj('knightsbridge-residence', '1', 4)}${pj('dream-land-interior', '1', 4)}${pj('sea-breeze-villa', '1', 8)}${pj('riviera', '1', 8)}${pj('sea-breeze-hotel', '1', 4)}${pj('santafe-2025', '2', 4)}${pic(ARMONI, 'studio', 'tour', 8)}</div></section>
+<div class="mod">${pj('armoni-residence', '1', 8)}${pj('knightsbridge-residence', '1', 4)}${pj('dream-land-interior', '1', 4)}${pj('white-city-apartment', '1', 8)}${pj('riviera', '1', 8)}${pj('sea-breeze-hotel', '1', 4)}${pj('santafe-2025', '2', 4)}${pj('sea-breeze-villa', '1', 8)}</div></section>
 <section class="intro"><p class="lead">${t(T.home.intro)}</p><p><a class="u" href="${href('services')}">${t(T.home.introLink)}</a></p></section>
 <section class="two">${half('interiors', T.home.fields.id, 'white-city-apartment', '2')}${half('visuals', T.home.fields.viz, 'riviera', '3')}</section>
 ${pairs(c, { h: T.home.pair, t: T.home.pairText, items: [['villa-exterior', 'render', 'site', true], ['sumgayit-kitchen', 'render', 'photo']] }, { extra: `<div class="pairs-cap">${[byId('villa-143'), su].map(p => `<a class="cap" href="${href(p.id)}"><b>${p.name}</b><span>${sub(p, t)}</span></a>`).join('')}</div>` })}
@@ -135,7 +135,7 @@ ${recog(c)}` };
 };
 
 // order of the index, row by row on the ruler, with the columns each cover takes
-const ROWS = [['mountain-house', 12], ['white-city-apartment', 8], ['knightsbridge-residence', 4], ['riviera', 8], ['sea-breeze-hotel', 4], ['dream-land-interior', 4], ['sumgayit-built', 4], ['sumgayit-apartment', 4], ['interactive-application', 12], ['villa-143', 4], ['sea-breeze-villa', 8], ['swiss-archviz', 4], ['tour', 8], ['santafe-2025', 4], ['farnsworth-house', 4], ['miami-towers', 4], ['philadelphia', 12]];
+const ROWS = [['mountain-house', 12], ['armoni-residence', 8], ['white-city-apartment', 4], ['knightsbridge-residence', 4], ['riviera', 8], ['sea-breeze-hotel', 4], ['dream-land-interior', 4], ['sumgayit-built', 4], ['sumgayit-apartment', 4], ['villa-143', 4], ['swiss-archviz', 4], ['interactive-application', 12], ['sea-breeze-villa', 8], ['santafe-2025', 4], ['tour', 8], ['farnsworth-house', 4], ['miami-towers', 4], ['philadelphia', 8]];
 const ORDER = ROWS.map(r => r[0]).filter(x => x !== 'tour');
 const list = ORDER.map(byId); if (list.some(x => !x) || list.length !== PROJECTS.length) throw Error('ORDER mismatch');
 const cover = p => ['sumgayit-built', 'farnsworth-house', 'santafe-2025'].includes(p.id) ? '2' : '1';
