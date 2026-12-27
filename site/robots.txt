@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lachinguluyev.com/sitemap.xml
